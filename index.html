@@ -16,6 +16,12 @@
     <link rel="stylesheet" href="lib/adminlte.css"><!--end::Required Plugin(AdminLTE)--><!-- apexcharts -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/apexcharts@3.37.1/dist/apexcharts.css" integrity="sha256-4MX+61mt9NVvvuPjUWdUdyfZfxSB1/Rf9WtqRHgG5S0=" crossorigin="anonymous"><!-- jsvectormap -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsvectormap@1.5.3/dist/css/jsvectormap.min.css" integrity="sha256-+uGLJmmTKOqBr+2E6KDYs/NRsHxSkONXFHUL0fy2O/4=" crossorigin="anonymous">
+      <link rel="icon" type="image/svg+xml" href="/img/logo-small.svg">
+<style>
+ul.sidebar-menu ul.nav.nav-treeview {
+    padding-left: 1em;
+}
+</style>
 </head> <!--end::Head--> <!--begin::Body-->
 
 <body class="layout-fixed sidebar-expand-lg bg-body-tertiary"> <!--begin::App Wrapper-->
@@ -35,44 +41,128 @@
                     <!--end::Brand Text--> </a> <!--end::Brand Link--> </div> <!--end::Sidebar Brand--> <!--begin::Sidebar Wrapper-->
             <div class="sidebar-wrapper">
                 <nav class="mt-2"> <!--begin::Sidebar Menu-->
-                    <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" role="menu" data-accordion="false">
-                        <li class="nav-item active"> <a href="home.html" class="nav-link"> <i class="fa-solid fa-house"></i>
-                                <p>Home</p>
-                            </a> </li>
-                        <li class="nav-item"> <a href="overview.html" class="nav-link"> <i class="fa-regular fa-rectangle-list"></i>
-                                <p>Overview</p>
-                            </a> </li>
-                            <li class="nav-item"> <a href="./content/proposal.html" class="nav-link"> <img src="img/proposal.svg" title="It's 2 wedding rings. Get it? It's a PROPOSAL :-)" style="color:#fff;height:1.4em;width:1.2em;">
-                                <p>Proposal</p>
-                            </a> </li>
-                        <li class="nav-item menu-open"> <a href="#" class="nav-link"> <i class="fa-solid fa-list-check"></i>
-                                <p>
-                                    Project Details
-                                    <i class="nav-arrow bi bi-chevron-right"></i>
-                                </p>
-                            </a>
-                            <ul class="nav nav-treeview">
-                                <li class="nav-item"> <a href="./content/architecture.html" class="nav-link"> <i class="fa-solid fa-gears"></i>
-                                        <p>Architecture</p>
-                                    </a> </li>
-                                <li class="nav-item"> <a href="./content/process.html" class="nav-link"> <i class="fa-solid fa-diagram-project"></i>
-                                        <p>Workflow</p>
-                                    </a> </li>
-                                <li class="nav-item"> <a href="./content/api.html" class="nav-link"> <i class="fa-solid fa-diagram-project"></i>
-                                        <p>API</p>
-                                    </a> </li>
-                                <li class="nav-item"> <a href="./content/monetization.html" class="nav-link"> <i class="fa-solid fa-diagram-project"></i>
-                                        <p>Monetization</p>
-                                    </a> </li>
-                                <li class="nav-item"> <a href="./content/analytics.html" class="nav-link" title="DocChain Notary Analytics"> <i class="fa-solid fa-diagram-project"></i>
-                                        <p>Analytics</p>
-                                    </a> </li>
-                                <li class="nav-item"> <a href="https://github.com/chrisrobison/docchain" title="DocChain Notary GitHub" class="nav-link"> <i class="fa-brands fa-github"></i>
-                                        <p>GitHub</p>
-                                    </a> </li>
-                            </ul>
-                        </li>
-                    </ul> <!--end::Sidebar Menu-->
+                    <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" role="menu" data-accordion="false">    <li class="nav-item"> 
+        <a href="content/home.html"  class="nav-link"> 
+        <i class="fa-solid fa-home"></i>
+        <p>DocChain Notary</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/about.html"  class="nav-link"> 
+        <i class="fa-solid fa-info-circle"></i>
+        <p>About</p>
+    </a> 
+    <ul class="nav nav-treeview">    <li class="nav-item"> 
+        <a href="content/overview.html"  class="nav-link"> 
+        <i class="fa-solid fa-eye"></i>
+        <p>Overview</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/analytics.html"  class="nav-link"> 
+        <i class="fa-solid fa-chart-bar"></i>
+        <p>Analytics</p>
+    </a> 
+    
+</li></ul>
+</li>    <li class="nav-item"> 
+        <a href="#"  class="nav-link"> 
+        <i class="fa-solid fa-layer-group"></i>
+        <p>Platform</p>
+    </a> 
+    <ul class="nav nav-treeview">    <li class="nav-item"> 
+        <a href="content/features.html"  class="nav-link"> 
+        <i class="fa-solid fa-star"></i>
+        <p>Features</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/architecture.html"  class="nav-link"> 
+        <i class="fa-solid fa-sitemap"></i>
+        <p>Architecture</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/process.html"  class="nav-link"> 
+        <i class="fa-solid fa-cogs"></i>
+        <p>Process</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/solutions.html"  class="nav-link"> 
+        <i class="fa-solid fa-puzzle-piece"></i>
+        <p>Solutions</p>
+    </a> 
+    
+</li></ul>
+</li>    <li class="nav-item"> 
+        <a href="#"  class="nav-link"> 
+        <i class="fa-solid fa-code"></i>
+        <p>Developers</p>
+    </a> 
+    <ul class="nav nav-treeview">    <li class="nav-item"> 
+        <a href="content/api.html"  class="nav-link"> 
+        <i class="fa-solid fa-plug"></i>
+        <p>API</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="https://github.com/chrisrobison/docchain"  target="_blank"  class="nav-link"> 
+        <i class="fa-solid fa-puzzle-piece"></i>
+        <p>GitHub</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/resources.html"  class="nav-link"> 
+        <i class="fa-solid fa-book"></i>
+        <p>Resources</p>
+    </a> 
+    
+</li></ul>
+</li>    <li class="nav-item"> 
+        <a href="content/pricing.html"  class="nav-link"> 
+        <i class="fa-solid fa-dollar-sign"></i>
+        <p>Pricing & Plans</p>
+    </a> 
+    <ul class="nav nav-treeview">    <li class="nav-item"> 
+        <a href="content/monetization.html"  class="nav-link"> 
+        <i class="fa-solid fa-chart-line"></i>
+        <p>Monetization</p>
+    </a> 
+    
+</li></ul>
+</li>    <li class="nav-item"> 
+        <a href="content/project.html"  class="nav-link"> 
+        <i class="fa-solid fa-project-diagram"></i>
+        <p>Project</p>
+    </a> 
+    <ul class="nav nav-treeview">    <li class="nav-item"> 
+        <a href="content/proposal.html"  class="nav-link"> 
+        <i class="fa-solid fa-file-alt"></i>
+        <p>Proposal</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/go-to-market.html"  class="nav-link"> 
+        <i class="fa-solid fa-rocket"></i>
+        <p>Go-to-Market</p>
+    </a> 
+    
+</li>    <li class="nav-item"> 
+        <a href="content/success.html"  class="nav-link"> 
+        <i class="fa-solid fa-trophy"></i>
+        <p>Success</p>
+    </a> 
+    
+</li></ul>
+</li>    <li class="nav-item"> 
+        <a href="content/contact.html"  class="nav-link"> 
+        <i class="fa-solid fa-envelope"></i>
+        <p>Contact</p>
+    </a> 
+    
+</li></ul>
+                    <!--end::Sidebar Menu-->
                 </nav>
             </div> <!--end::Sidebar Wrapper-->
         </aside> <!--end::Sidebar--> <!--begin::App Main-->
@@ -134,8 +224,12 @@
                 const tgt = evt.target.closest("a");
                 if (tgt) {
                     let link = tgt.getAttribute("href");
+                    let dest = tgt.getAttribute("target");
 
-                    if (link && link !== "#") {
+                    if (dest) {
+                        window.open(link, dest);
+                        return false;
+                    } else if (link && link !== "#") {
                         $("#viewer").contentWindow.location.href = link;
                     }
                     evt.preventDefault();
