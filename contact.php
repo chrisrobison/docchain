@@ -15,7 +15,9 @@ if (array_key_exists("name", $in) && array_key_exists("email", $in) && array_key
     }
     $now = date("Ymdhis");
     $in['date'] = date("Y-m-d h:i:s");
-    $json = file_get_contents("incoming.txt");
+    // incoming.txt and incoming/ are runtime data (gitignored); create them on first use.
+    if (!is_dir("incoming")) { mkdir("incoming", 0750, true); }
+    $json = file_exists("incoming.txt") ? file_get_contents("incoming.txt") : "[]";
 
     $all = json_decode($json);
     if (is_array($all)) {

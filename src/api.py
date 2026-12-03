@@ -3,6 +3,7 @@ from fastapi.security import OAuth2PasswordBearer, OAuth2PasswordRequestForm
 from pydantic import BaseModel
 from typing import Optional, Dict
 import hashlib
+import os
 import jwt
 from datetime import datetime, timedelta
 from stellar_sdk import Server, Keypair, TransactionBuilder, Network
@@ -11,7 +12,13 @@ from motor.motor_asyncio import AsyncIOMotorClient
 import uvicorn
 
 # Configuration
-SECRET_KEY = "***REMOVED***"
+SECRET_KEY = os.environ.get("DOCCHAIN_SECRET_KEY")
+if not SECRET_KEY:
+    raise RuntimeError(
+        "DOCCHAIN_SECRET_KEY environment variable is not set. "
+        "Set it to a long random string used to sign JWTs "
+        "(e.g. `export DOCCHAIN_SECRET_KEY=$(openssl rand -hex 32)`)."
+    )
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 STELLAR_NETWORK_URL = "https://horizon-testnet.stellar.org"

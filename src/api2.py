@@ -5,6 +5,7 @@ from typing import Optional, Dict, List
 from datetime import datetime, timedelta
 from enum import Enum
 import hashlib
+import os
 import jwt
 from stellar_sdk import Server, Keypair, TransactionBuilder, Network
 from motor.motor_asyncio import AsyncIOMotorClient
@@ -14,7 +15,13 @@ import uvicorn
 # Configuration
 STELLAR_NETWORK_URL = "https://horizon-testnet.stellar.org"
 MONGO_URL = "mongodb://localhost:27017"
-SECRET_KEY = "***REMOVED***"
+SECRET_KEY = os.environ.get("DOCCHAIN_SECRET_KEY")
+if not SECRET_KEY:
+    raise RuntimeError(
+        "DOCCHAIN_SECRET_KEY environment variable is not set. "
+        "Set it to a long random string used to sign JWTs "
+        "(e.g. `export DOCCHAIN_SECRET_KEY=$(openssl rand -hex 32)`)."
+    )
 ALGORITHM = "HS256"
 
 app = FastAPI(title="DocChain Digital Notary Service API")

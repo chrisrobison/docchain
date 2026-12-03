@@ -33,6 +33,10 @@ npm install
 cp .env.example .env
 # Edit .env with your credentials
 
+# The Python API (src/api.py, src/api2.py) refuses to start unless a JWT signing
+# secret is provided in the environment:
+export DOCCHAIN_SECRET_KEY=$(openssl rand -hex 32)
+
 # Run development server
 npm run dev
 
