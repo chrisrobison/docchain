@@ -15,3 +15,7 @@ package-lock.json
 .vscode
 .htaccess
 src/notary-contract
+
+# Runtime contact-form submissions (personal data)
+incoming/
+incoming.txt
